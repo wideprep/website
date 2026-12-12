@@ -18,6 +18,12 @@ const BUSINESS = [
     'email'   => 'contact@wideprep.in',
     'address' => '609, Aditya Enclave, Ameerpet, Hyderabad, Telangana 500038, India',
     'city'    => 'Hyderabad',
+    // Contact page extras. Anything left empty is simply not shown.
+    'whatsapp'  => '918332817332',   // digits with country code, e.g. 91 followed by the 10-digit number
+    'hours'     => 'All days, 9 am to 5 pm',
+    'instagram' => 'https://www.instagram.com/wideprep.in',   // full https:// page links
+    'facebook'  => 'https://www.facebook.com/share/199vM3vDPG/',
+    'youtube'   => '',
 ];
 
 require_once __DIR__ . '/courses.php';
